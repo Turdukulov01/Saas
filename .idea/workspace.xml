@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="32f24bb7-fa1c-4c26-9a60-aba4b33f7817" name="gitIgnore" comment="">
+      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/SaasCrm.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/alembic.ini" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/alembic/README" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/alembic/env.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/alembic/script.py.mako" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/alembic/versions/101a239c6e01_add_products.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/alembic/versions/28dfa142f64d_init_schema.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/alembic/versions/74939e3c6881_recreate_lost_74939e3c6881.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/alembic/versions/fa0de344d7b2_add_payments_proper.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/uv.lock" afterDir="false" />
+    </list>
+    <list id="bdc145e3-5dd1-4d20-b0c6-f5d2ce409653" name="Changes" comment="add: create core project">
+      <change afterPath="$PROJECT_DIR$/.dockerignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.env.example" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dictionaries/project.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Payments/elqr_client.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Payments/freedompay_client.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/alembic/versions/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/api/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/api/v1/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/api/v1/auth/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/api/v1/auth/autherized.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/api/v1/auth/register.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/api/v1/router/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/api/v1/router/orders_router.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/api/v1/router/payments_router.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/api/v1/router/products_router.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/core/deps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/core/security.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/repositories/order_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/repositories/payment_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/repositories/product_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/repositories/seller_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/schemas/order_schemas.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/schemas/payment_schemas.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/schemas/product_schemas.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/schemas/seller_schemas.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/services/order_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/services/payment_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/services/product_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/services/seller_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/base_models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/item/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/item/product.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/item/product_image.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/logs/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/logs/event_log.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/orders/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/orders/order.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/orders/order_delivery.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/payments/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/payments/payment.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/subscrtiptions/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/subscrtiptions/subscription.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/subscrtiptions/subscription_plan.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/user/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/user/customer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/user/seller.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/webhooks/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dbPostgres/webhooks/webhook_event.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/telegram/di.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/telegram/handler.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/telegram/keyboard.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/deps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/utilsDB/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/utilsDB/configdb.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/utilsDB/dbhelper.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/utilsEnum/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/utilsEnum/order_enum_utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/utilsEnum/payment_enum_utils.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Dockerfile" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="32rilbbvn7Xk0U61Od3dnyRCCga" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;develop&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Amin_stors\PycharmProjects\PythonProject12\studyy\backend\api\v1\auth" />
+      <recent name="C:\Users\Amin_stors\PycharmProjects\PythonProject12\studyy\backend\api\v1" />
+      <recent name="C:\Users\Amin_stors\PycharmProjects\PythonProject12\studyy\backend\api\router" />
+      <recent name="C:\Users\Amin_stors\PycharmProjects\PythonProject12\studyy\dbPostgres\webhooks" />
+      <recent name="C:\Users\Amin_stors\PycharmProjects\PythonProject12\studyy\dbPostgres\payments" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
+      <module name="SaasCrm" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="Tox" factoryName="Tox">
+      <module name="SaasCrm" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="docs" factoryName="Docutils task">
+      <module name="SaasCrm" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="docutils_input_file" value="" />
+      <option name="docutils_output_file" value="" />
+      <option name="docutils_params" value="" />
+      <option name="docutils_task" value="" />
+      <option name="docutils_open_in_browser" value="false" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="docs" factoryName="Sphinx task">
+      <module name="SaasCrm" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="docutils_input_file" value="" />
+      <option name="docutils_output_file" value="" />
+      <option name="docutils_params" value="" />
+      <option name="docutils_task" value="" />
+      <option name="docutils_open_in_browser" value="false" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="tests" factoryName="Autodetect">
+      <module name="SaasCrm" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="tests" factoryName="Doctests">
+      <module name="SaasCrm" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="CLASS_NAME" value="" />
+      <option name="METHOD_NAME" value="" />
+      <option name="FOLDER_NAME" value="" />
+      <option name="TEST_TYPE" value="TEST_SCRIPT" />
+      <option name="PATTERN" value="" />
+      <option name="USE_PATTERN" value="false" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-82724e2b1abb-e2d783800521-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-251.28293.52" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task id="Default" summary="Default task">
+      <changelist id="bdc145e3-5dd1-4d20-b0c6-f5d2ce409653" name="Changes" comment="" />
+      <created>1758185244017</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1759936320013</updated>
+    </task>
+    <task active="true" id="LOCAL-00001" summary="gitIgnore">
+      <changelist id="32f24bb7-fa1c-4c26-9a60-aba4b33f7817" name="gitIgnore" comment="для гит игнора" />
+      <created>1759936319859</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1759936320013</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <option name="trackContextForNewChangelist" value="true" />
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="MAKE_NEW_CHANGELIST_ACTIVE" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <default-breakpoints>
+        <breakpoint type="python-exception">
+          <properties notifyOnTerminate="true" exception="BaseException">
+            <option name="notifyOnTerminate" value="true" />
+          </properties>
+        </breakpoint>
+      </default-breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

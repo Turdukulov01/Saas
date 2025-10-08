@@ -1,0 +1,1 @@
+from dbPostgres.item.product import Product
