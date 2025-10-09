@@ -8,7 +8,7 @@ from sqlalchemy import String, BigInteger, DateTime, Boolean, ForeignKey
 from sqlalchemy.dialects.postgresql import UUID, CITEXT
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
-from dbPostgres.base_models import Base
+from dbpostgres.base_models import Base
 
 class Seller(Base):
     __tablename__ = "sellers"

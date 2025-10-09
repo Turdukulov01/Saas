@@ -5,7 +5,7 @@ from typing import Any
 import sqlalchemy as sa
 from sqlalchemy import ForeignKey, String, Numeric
 from sqlalchemy.ext.mutable import MutableList
-from dbPostgres.base_models import Base
+from dbpostgres.base_models import Base
 from utils.utilsEnum.order_enum_utils import OrderStatusEnum, order_status
 from sqlalchemy.dialects.postgresql import JSONB, UUID
 from sqlalchemy.orm import mapped_column, Mapped, relationship

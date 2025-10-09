@@ -6,7 +6,7 @@ from sqlalchemy.dialects.postgresql import UUID, JSONB
 from sqlalchemy.ext.mutable import MutableDict
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
-from dbPostgres.base_models import Base
+from dbpostgres.base_models import Base
 from utils.utilsEnum.payment_enum_utils import PaymentStatusEnum, payment_status
 
 class Payment(Base):

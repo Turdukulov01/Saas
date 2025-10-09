@@ -23,14 +23,14 @@ config.set_main_option("sqlalchemy.url", settings.DB_URL)
 # from myapp import model
 # target_metadata = model.Base.metadata
 try:
-    from dbPostgres import base_models
+    from dbpostgres import base_models
 except Exception as e:
     raise RuntimeError("Не удалось импортировать Base"+ str(e))
-import dbPostgres.item.product
-import dbPostgres.orders.order
-import dbPostgres.user.seller
-import dbPostgres.user.customer
-import dbPostgres.payments.payment
+import dbpostgres.item.product
+import dbpostgres.orders.order
+import dbpostgres.user.seller
+import dbpostgres.user.customer
+import dbpostgres.payments.payment
 
 target_metadata = base_models.Base.metadata
 

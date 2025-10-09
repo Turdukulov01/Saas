@@ -1,6 +1,6 @@
 from sqlalchemy.dialects.postgresql import CITEXT
 
-from dbPostgres.base_models import Base
+from dbpostgres.base_models import Base
 
 from sqlalchemy.orm import mapped_column, Mapped
 from sqlalchemy import String, ForeignKey, BigInteger, TIMESTAMP, text

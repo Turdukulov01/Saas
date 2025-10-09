@@ -1,1 +1,0 @@
-from dbPostgres.payments.payment import Payment

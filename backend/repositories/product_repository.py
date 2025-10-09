@@ -7,7 +7,7 @@ from sqlalchemy import select, update, delete
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import joinedload
 
-from dbPostgres.item.product import Product as ProductModel
+from dbpostgres.item.product import Product as ProductModel
 
 
 class ProductRepository:

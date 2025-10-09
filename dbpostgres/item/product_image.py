@@ -3,7 +3,7 @@ import sqlalchemy as sa
 from sqlalchemy import Integer, Boolean, TEXT, ForeignKey
 from sqlalchemy.dialects.postgresql import UUID
 from sqlalchemy.orm import Mapped, mapped_column, relationship
-from dbPostgres.base_models import Base
+from dbpostgres.base_models import Base
 
 # ВАЖНО: объяви этот Enum один раз в проекте (не дублируй в разных файлах)
 storage_enum = sa.Enum("telegram", "s3", "local", name="image_storage")

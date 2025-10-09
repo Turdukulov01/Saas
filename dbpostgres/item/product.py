@@ -3,7 +3,7 @@ from decimal import Decimal
 
 from sqlalchemy import ForeignKey, String, TEXT, Numeric
 from sqlalchemy.dialects.postgresql.base import UUID
-from dbPostgres.base_models import Base
+from dbpostgres.base_models import Base
 from sqlalchemy.orm import mapped_column, Mapped, relationship
 
 
